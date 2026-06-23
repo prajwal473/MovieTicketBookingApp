@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_register.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_booking_history.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_booking_history.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_item_movie.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/item_movie.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_screen_curve.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_screen_curve.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_movie_list.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_movie_list.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_input.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_payment.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_ticket.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_ticket.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_card.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_seat_available.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_seat_available.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_login.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_button.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_button.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_seat_selected.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_seat_selected.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_movie_detail.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_movie_detail.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_splash.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_activity_seat_selection.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/activity_seat_selection.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_bg_seat_booked.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/bg_seat_booked.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/layout_item_booking.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/layout/item_booking.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.movieticketbooking.app-merged_res-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.movieticketbooking.app-main-35:/drawable/ic_launcher_foreground.xml"
+    }
+]

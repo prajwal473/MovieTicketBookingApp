@@ -1,0 +1,172 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.movieticketbooking"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] C:\Users\Prajwal\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.movieticketbooking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] C:\Users\Prajwal\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] C:\Users\Prajwal\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.movieticketbooking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] C:\Users\Prajwal\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] C:\Users\Prajwal\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:4:5-29:19
+18        android:allowBackup="true"
+18-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.12.0] C:\Users\Prajwal\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:icon="@mipmap/ic_launcher"
+22-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:6:9-43
+23        android:label="Movie Ticket Booking"
+23-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:7:9-45
+24        android:testOnly="true"
+25        android:theme="@style/Theme.MovieTicketBooking"
+25-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:8:9-56
+26        android:usesCleartextTraffic="false" >
+26-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:9:9-45
+27        <activity
+27-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:11:9-18:20
+28            android:name="com.example.movieticketbooking.ui.SplashActivity"
+28-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:12:13-46
+29            android:exported="true" >
+29-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:13:13-36
+30            <intent-filter>
+30-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:14:13-17:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:15:17-69
+31-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:15:25-66
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:16:17-77
+33-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:16:27-74
+34            </intent-filter>
+35        </activity>
+36        <activity
+36-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:20:9-79
+37            android:name="com.example.movieticketbooking.ui.LoginActivity"
+37-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:20:19-51
+38            android:exported="false" />
+38-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:20:52-76
+39        <activity
+39-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:21:9-82
+40            android:name="com.example.movieticketbooking.ui.RegisterActivity"
+40-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:21:19-54
+41            android:exported="false" />
+41-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:21:55-79
+42        <activity
+42-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:22:9-83
+43            android:name="com.example.movieticketbooking.ui.MovieListActivity"
+43-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:22:19-55
+44            android:exported="false" />
+44-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:22:56-80
+45        <activity
+45-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:23:9-85
+46            android:name="com.example.movieticketbooking.ui.MovieDetailActivity"
+46-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:23:19-57
+47            android:exported="false" />
+47-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:23:58-82
+48        <activity
+48-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:24:9-87
+49            android:name="com.example.movieticketbooking.ui.SeatSelectionActivity"
+49-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:24:19-59
+50            android:exported="false" />
+50-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:24:60-84
+51        <activity
+51-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:25:9-81
+52            android:name="com.example.movieticketbooking.ui.PaymentActivity"
+52-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:25:19-53
+53            android:exported="false" />
+53-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:25:54-78
+54        <activity
+54-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:26:9-80
+55            android:name="com.example.movieticketbooking.ui.TicketActivity"
+55-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:26:19-52
+56            android:exported="false" />
+56-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:26:53-77
+57        <activity
+57-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:27:9-88
+58            android:name="com.example.movieticketbooking.ui.BookingHistoryActivity"
+58-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:27:19-60
+59            android:exported="false" />
+59-->E:\MovieTicketApp\app\src\main\AndroidManifest.xml:27:61-85
+60
+61        <provider
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+62            android:name="androidx.startup.InitializationProvider"
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+63            android:authorities="com.example.movieticketbooking.androidx-startup"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+64            android:exported="false" >
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+65            <meta-data
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+67                android:value="androidx.startup" />
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Prajwal\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Prajwal\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+69-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Prajwal\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+70                android:value="androidx.startup" />
+70-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Prajwal\.gradle\caches\transforms-3\ebeb0bbad0da86e0f22c3eb70a97fea9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+73                android:value="androidx.startup" />
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+74        </provider>
+75
+76        <receiver
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+77            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+78            android:directBootAware="false"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+79            android:enabled="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+80            android:exported="true"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+81            android:permission="android.permission.DUMP" >
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+83                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+86                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+89                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+92                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Prajwal\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+93            </intent-filter>
+94        </receiver>
+95    </application>
+96
+97</manifest>
